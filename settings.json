@@ -1,0 +1,17 @@
+{
+  // Tell VSCode Solidity where to find remappings
+  "solidity.remappings": [
+    "@chainlink/contracts=lib/chainlink-brownie-contracts/contracts",
+    "@openzeppelin/contracts=lib/openzeppelin-contracts/contracts",
+    "@forge-std=lib/forge-std/src"
+  ],
+
+  // Optional: enable formatting + linting
+  "solidity.formatter": "forge",
+  "solidity.defaultCompiler": "remote",
+  "solidity.compileUsingRemoteVersion": "v0.8.20",
+
+   "[solidity]": {
+    "editor.formatOnSave": true
+  }
+}
